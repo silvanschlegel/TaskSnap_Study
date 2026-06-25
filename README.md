@@ -52,11 +52,6 @@
 
 # TaskSnap — Setup Guide (Windows)
 
-Download at: https://github.com/silvanschlegel/TaskSnap_Study/releases
-
-> Current release: **1.0.2**. The `x.x.x` / `x.y.z` placeholders below let this guide survive future auto-updates.
-> 
-
 ## 1. Install the app
 
 - Download **`tasksnap-Setup-x.x.x.exe`** from the release page.
