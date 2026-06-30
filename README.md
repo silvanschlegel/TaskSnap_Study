@@ -1,6 +1,6 @@
 # TaskSnap — Setup Guide (macOS)
 
-> Current release: **1.0.4**
+> Current release: **1.0.6**
 > 
 
 ## 1. Install the app
